@@ -1,4 +1,3 @@
-const EMAIL = 'digvijaysingh5360@gmail.com';
 const $ = (s, root = document) => root.querySelector(s);
 const $$ = (s, root = document) => [...root.querySelectorAll(s)];
 const calm = matchMedia('(prefers-reduced-motion: reduce)');
@@ -18,6 +17,7 @@ const shutter = $('#shutter');
 const photo = $('#shop-img');
 const OPEN = 'translateY(calc(-100% + 12px))';
 const SHUT = 'translateY(0)';
+const base = photo.getAttribute('src').replace(/img\/.*/, ''); // '' at the root, '../' in /projects/
 let turn = 0;
 // Wait for a picture, but never keep the shop shut because of a slow one.
 const ready = img => Promise.race([img.decode().catch(() => {}), new Promise(r => setTimeout(r, 2000))]);
@@ -35,7 +35,7 @@ async function openShop(key) {
   const mine = ++turn;
   const shop = shops[key];
   const next = new Image();
-  next.src = `img/${shop.img}.webp`;
+  next.src = `${base}img/${shop.img}.webp`;
   await Promise.all([ready(next), roll(SHUT, 420, 'cubic-bezier(.5,0,.9,.6)')]);
   if (mine !== turn) return; // a newer choice took over
 
@@ -73,51 +73,3 @@ $$('.toggle').forEach(group => {
     views.classList.toggle('show-second', b.dataset.view === '1');
   }));
 });
-
-/* ---------- Brief: choices write the message ---------- */
-const form = $('#brief-form');
-const msg = $('#msg');
-const send = $('#send');
-const status = $('#status');
-let edited = false;
-
-const list = items => items.length < 2 ? items.join('') : `${items.slice(0, -1).join(', ')} and ${items.at(-1)}`;
-
-function updateLink() {
-  send.href = `mailto:${EMAIL}?subject=${encodeURIComponent('Website project')}&body=${encodeURIComponent(msg.value.replace(/\n/g, '\r\n'))}`;
-}
-function write() {
-  const data = new FormData(form);
-  const needs = data.getAll('need');
-  const when = data.get('when');
-  msg.value = [
-    'Hi Digvijay,',
-    `I run ${data.get('biz')} and I'd like a website${needs.length ? '. It should ' + list(needs) : ''}.`,
-    when ? `I'd like it ready ${when}.` : "I don't have a date in mind yet.",
-    'Can we talk about it?',
-  ].join('\n\n');
-  updateLink();
-}
-form.addEventListener('change', () => {
-  if (edited) { // never overwrite what the visitor typed
-    status.textContent = 'You edited the message, so your choices no longer change it.';
-    return;
-  }
-  write();
-});
-form.addEventListener('submit', e => e.preventDefault());
-msg.addEventListener('input', () => {
-  edited = msg.value.trim() !== '';
-  status.textContent = '';
-  updateLink();
-});
-$('#copy').addEventListener('click', async () => {
-  try {
-    await navigator.clipboard.writeText(msg.value);
-    status.textContent = 'Message copied.';
-  } catch {
-    msg.select();
-    status.textContent = 'Press Ctrl+C to copy the selected message.';
-  }
-});
-write();

@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Projects by Digvijay Singh, web developer</title>
+<meta name="description" content="Live websites and web apps designed and built by Digvijay Singh.">
+<meta name="theme-color" content="#1f3fa8">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='5' fill='%231f3fa8'/%3E%3Cpath d='M5 8h22M5 13h22M5 18h22' stroke='%23ffc629' stroke-width='3'/%3E%3C/svg%3E">
+<link rel="preload" href="../fonts/anek-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../style.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top wrap"><span class="name">Digvijay Singh</span></header>
+
+<main id="main">
+<section class="hero wrap">
+  <div class="hero-text">
+    <h1>Six projects you can open and try.</h1>
+    <p>I'm Digvijay, a full-stack web developer. I designed and built each of these, and they are all live.</p>
+    <div class="actions"><a class="btn" href="#work">See the projects</a></div>
+  </div>
+
+  <div class="shop" id="shop">
+    <div class="sign" id="sign"><span id="sign-name">Little Lantern Café</span></div>
+    <div class="front">
+      <a id="shop-link" href="https://little-lantern-cafe.resumeiq.workers.dev" target="_blank" rel="noopener" aria-label="Open the Little Lantern Café site">
+        <img id="shop-img" src="../img/cafe-home.webp" width="1440" height="900" alt="Little Lantern Café home page" fetchpriority="high">
+      </a>
+      <div class="shutter" id="shutter" aria-hidden="true"><b>Digvijay Singh</b><span>Websites made in Kota</span></div>
+    </div>
+    <div class="trades" role="group" aria-label="Choose a shop to open">
+      <button type="button" aria-pressed="true" data-shop="cafe">Café</button>
+      <button type="button" aria-pressed="false" data-shop="forge">Parts shop</button>
+      <button type="button" aria-pressed="false" data-shop="him">Travel</button>
+      <button type="button" aria-pressed="false" data-shop="nyay">Legal help</button>
+      <button type="button" aria-pressed="false" data-shop="res">Careers</button>
+    </div>
+  </div>
+</section>
+
+<section id="work" class="wrap projects">
+  <h2>The projects</h2>
+  <article class="case cafe">
+    <div class="case-text">
+      <h3>Little Lantern Café</h3>
+      <p>Customers browse the menu, pick a 15-minute pickup slot and pay at the counter. Staff move each order from received to ready on their own screen.</p>
+      <p class="note">A concept café that works end to end. Built with React, Express and Postgres.</p>
+      <div class="toggle" role="group" aria-label="Little Lantern Café view">
+        <button type="button" aria-pressed="true" data-view="0">Customer view</button>
+        <button type="button" aria-pressed="false" data-view="1">Staff view</button>
+      </div>
+      <p class="links"><a href="https://little-lantern-cafe.resumeiq.workers.dev" target="_blank" rel="noopener">Open the café site</a></p>
+    </div>
+    <div class="views">
+      <img src="../img/cafe-home.webp" width="1440" height="900" loading="lazy" alt="Café home page with opening status and an order for pickup button">
+      <img class="second" src="../img/cafe-staff.webp" width="1440" height="900" loading="lazy" alt="Staff screen showing three orders: ready to collect, being made and received">
+    </div>
+    <img class="phone" src="../img/cafe-mobile.webp" width="520" height="1125" loading="lazy" alt="Café menu on a phone, with a basket bar">
+  </article>
+
+  <article class="case forge">
+    <div class="case-text">
+      <h3>ForgeFlow</h3>
+      <p>Billing for workshops and parts shops. Type a part number, set the quantity, and the price fills in. Print with GST or without, even when the internet is down.</p>
+      <p class="note">Used by a machine-parts workshop. Built with JavaScript, Cloudflare D1 and Supabase Auth.</p>
+      <div class="toggle" role="group" aria-label="ForgeFlow view">
+        <button type="button" aria-pressed="true" data-view="0">Make a bill</button>
+        <button type="button" aria-pressed="false" data-view="1">Shop overview</button>
+      </div>
+      <p class="links"><a href="https://digvijayy.pages.dev" target="_blank" rel="noopener">Open ForgeFlow</a></p>
+    </div>
+    <div class="views">
+      <img src="../img/forge-bill.webp" width="1440" height="900" loading="lazy" alt="New bill form with three parts, a discount and the total">
+      <img class="second" src="../img/forge-home.webp" width="1440" height="900" loading="lazy" alt="Shop overview with money to collect and recent bills">
+    </div>
+    <img class="phone" src="../img/forge-mobile.webp" width="520" height="1125" loading="lazy" alt="ForgeFlow on a phone">
+  </article>
+
+  <article class="case him">
+    <div class="case-text">
+      <h3>Himvoya</h3>
+      <p>A travel guide to 92 places in India and 30 mountain treks, with live weather. Add places, choose dates and a budget, and it drafts the trip day by day.</p>
+      <p class="note">My own project. Built with React, TypeScript, Tailwind and Cloudflare.</p>
+      <p class="links"><a href="https://himvoya.resumeiq.workers.dev" target="_blank" rel="noopener">Open Himvoya</a></p>
+    </div>
+    <div class="views">
+      <img src="../img/him-home.webp" width="1280" height="800" loading="lazy" alt="Himvoya home page with destination search and photos of Ladakh, Varanasi and Alappuzha">
+    </div>
+    <img class="phone" src="../img/him-mobile.webp" width="520" height="955" loading="lazy" alt="Himvoya on a phone">
+  </article>
+
+  <ul class="more">
+    <li>
+      <img src="../img/nyay-home.webp" width="1280" height="800" loading="lazy" alt="">
+      <div><h3>NyayMitra</h3><p>Step-by-step help with certificates, affidavits and stamp duty, in 10 Indian languages.</p></div>
+      <p class="links"><a href="https://nyaymitra.resumeiq.workers.dev" target="_blank" rel="noopener">Open NyayMitra</a></p>
+    </li>
+    <li>
+      <img src="../img/res-home.webp" width="1440" height="900" loading="lazy" alt="">
+      <div><h3>ResumeIQ</h3><p>Checks a resume, scores it out of 100 and says what to fix first. Files stay on the user's device.</p></div>
+      <p class="links"><a href="https://resume-analyzer.resumeiq.workers.dev" target="_blank" rel="noopener">Open ResumeIQ</a></p>
+    </li>
+    <li>
+      <img src="../img/shelf-home.webp" width="1440" height="900" loading="lazy" alt="">
+      <div><h3>Shelfspace</h3><p>An online library with a 3D book reader. Pages turn like paper, with sound if you want it.</p></div>
+      <p class="links"><a href="https://shelfspace-woad.vercel.app" target="_blank" rel="noopener">Open Shelfspace</a></p>
+    </li>
+  </ul>
+</section>
+</main>
+
+<footer class="wrap">
+  <span>© 2026 Digvijay Singh</span>
+  <a href="#main">Back to top</a>
+</footer>
+<script src="../script.js"></script>
+</body>
+</html>

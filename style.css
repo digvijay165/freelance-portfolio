@@ -137,6 +137,9 @@ nav a:not(.btn):hover { text-decoration: underline; }
 .more img { border-radius: 5px; }
 .more div p { max-width: 52ch; margin-top: .3rem; }
 
+.projects { padding-bottom: clamp(3rem, 6vw, 5rem); }
+.projects h2 { margin-bottom: 2rem; }
+
 /* Services */
 .services { margin-top: clamp(4rem, 8vw, 7rem); padding-block: clamp(4rem, 8vw, 7rem); background: var(--white); }
 .services dl { margin: 2.5rem 0 5rem; }
