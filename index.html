@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Digvijay Singh, freelance web developer in Kota</title>
+<meta name="description" content="Freelance web developer in Kota, India. I build websites, online ordering and billing tools for shops, cafés and small businesses.">
+<meta property="og:title" content="Digvijay Singh, freelance web developer">
+<meta property="og:description" content="Websites, online ordering and billing tools for small businesses.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#1f3fa8">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='5' fill='%231f3fa8'/%3E%3Cpath d='M5 8h22M5 13h22M5 18h22' stroke='%23ffc629' stroke-width='3'/%3E%3C/svg%3E">
+<link rel="preload" href="fonts/anek-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top wrap">
+  <a class="name" href="#main">Digvijay Singh</a>
+  <nav aria-label="Main">
+    <a href="#work">Work</a>
+    <a href="#services">Services</a>
+    <a href="#about">About</a>
+    <a class="btn btn-small" href="#brief">Start a project</a>
+  </nav>
+</header>
+
+<main id="main">
+
+<section class="hero wrap">
+  <div class="hero-text">
+    <h1>Your shop has a front door. Give it a website too.</h1>
+    <p>I'm Digvijay, a freelance web developer in Kota. I build websites, online ordering and billing tools for small businesses.</p>
+    <div class="actions">
+      <a class="btn" href="#brief">Start a project</a>
+      <a class="link" href="#work">See my work</a>
+    </div>
+  </div>
+
+  <div class="shop" id="shop">
+    <div class="sign" id="sign"><span id="sign-name">Little Lantern Café</span></div>
+    <div class="front">
+      <a id="shop-link" href="https://little-lantern-cafe.resumeiq.workers.dev" target="_blank" rel="noopener" aria-label="Open the Little Lantern Café site">
+        <img id="shop-img" src="img/cafe-home.webp" width="1440" height="900" alt="Little Lantern Café home page" fetchpriority="high">
+      </a>
+      <div class="shutter" id="shutter" aria-hidden="true"><b>Digvijay Singh</b><span>Websites made in Kota</span></div>
+    </div>
+    <div class="trades" role="group" aria-label="Choose a shop to open">
+      <button type="button" aria-pressed="true" data-shop="cafe">Café</button>
+      <button type="button" aria-pressed="false" data-shop="forge">Parts shop</button>
+      <button type="button" aria-pressed="false" data-shop="him">Travel</button>
+      <button type="button" aria-pressed="false" data-shop="nyay">Legal help</button>
+      <button type="button" aria-pressed="false" data-shop="res">Careers</button>
+    </div>
+  </div>
+</section>
+
+<section id="work" class="wrap">
+  <div class="head">
+    <h2>Work you can open and try</h2>
+    <p>Every project here is live. I designed and built each one, and the code is public.</p>
+  </div>
+
+  <article class="case cafe">
+    <div class="case-text">
+      <h3>Little Lantern Café</h3>
+      <p>Customers browse the menu, pick a 15-minute pickup slot and pay at the counter. Staff move each order from received to ready on their own screen.</p>
+      <p class="note">A concept café that works end to end. Built with React, Express and Postgres.</p>
+      <div class="toggle" role="group" aria-label="Little Lantern Café view">
+        <button type="button" aria-pressed="true" data-view="0">Customer view</button>
+        <button type="button" aria-pressed="false" data-view="1">Staff view</button>
+      </div>
+      <p class="links"><a href="https://little-lantern-cafe.resumeiq.workers.dev" target="_blank" rel="noopener">Open the café site</a> <a href="https://github.com/digvijay165/little-lantern-cafe" target="_blank" rel="noopener">View the code</a></p>
+    </div>
+    <div class="views">
+      <img src="img/cafe-home.webp" width="1440" height="900" loading="lazy" alt="Café home page with opening status and an order for pickup button">
+      <img class="second" src="img/cafe-staff.webp" width="1440" height="900" loading="lazy" alt="Staff screen showing three orders: ready to collect, being made and received">
+    </div>
+    <img class="phone" src="img/cafe-mobile.webp" width="520" height="1125" loading="lazy" alt="Café menu on a phone, with a basket bar">
+  </article>
+
+  <article class="case forge">
+    <div class="case-text">
+      <h3>ForgeFlow</h3>
+      <p>Billing for workshops and parts shops. Type a part number, set the quantity, and the price fills in. Print with GST or without, even when the internet is down.</p>
+      <p class="note">Used by a machine-parts workshop. Built with JavaScript, Cloudflare D1 and Supabase Auth.</p>
+      <div class="toggle" role="group" aria-label="ForgeFlow view">
+        <button type="button" aria-pressed="true" data-view="0">Make a bill</button>
+        <button type="button" aria-pressed="false" data-view="1">Shop overview</button>
+      </div>
+      <p class="links"><a href="https://digvijayy.pages.dev" target="_blank" rel="noopener">Open ForgeFlow</a> <a href="https://github.com/digvijay165/forgeflow" target="_blank" rel="noopener">View the code</a></p>
+    </div>
+    <div class="views">
+      <img src="img/forge-bill.webp" width="1440" height="900" loading="lazy" alt="New bill form with three parts, a discount and the total">
+      <img class="second" src="img/forge-home.webp" width="1440" height="900" loading="lazy" alt="Shop overview with money to collect and recent bills">
+    </div>
+    <img class="phone" src="img/forge-mobile.webp" width="520" height="1125" loading="lazy" alt="ForgeFlow on a phone">
+  </article>
+
+  <article class="case him">
+    <div class="case-text">
+      <h3>Himvoya</h3>
+      <p>A travel guide to 92 places in India and 30 mountain treks, with live weather. Add places, choose dates and a budget, and it drafts the trip day by day.</p>
+      <p class="note">My own project. Built with React, TypeScript, Tailwind and Cloudflare.</p>
+      <p class="links"><a href="https://himvoya.resumeiq.workers.dev" target="_blank" rel="noopener">Open Himvoya</a> <a href="https://github.com/digvijay165/himvoya" target="_blank" rel="noopener">View the code</a></p>
+    </div>
+    <div class="views">
+      <img src="img/him-home.webp" width="1280" height="800" loading="lazy" alt="Himvoya home page with destination search and photos of Ladakh, Varanasi and Alappuzha">
+    </div>
+    <img class="phone" src="img/him-mobile.webp" width="520" height="955" loading="lazy" alt="Himvoya on a phone">
+  </article>
+
+  <ul class="more">
+    <li>
+      <img src="img/nyay-home.webp" width="1280" height="800" loading="lazy" alt="">
+      <div><h3>NyayMitra</h3><p>Step-by-step help with certificates, affidavits and stamp duty, in 10 Indian languages.</p></div>
+      <p class="links"><a href="https://nyaymitra.resumeiq.workers.dev" target="_blank" rel="noopener">Open NyayMitra</a> <a href="https://github.com/digvijay165/nyaymitra" target="_blank" rel="noopener" aria-label="View the NyayMitra code">View the code</a></p>
+    </li>
+    <li>
+      <img src="img/res-home.webp" width="1440" height="900" loading="lazy" alt="">
+      <div><h3>ResumeIQ</h3><p>Checks a resume, scores it out of 100 and says what to fix first. Files stay on the user's device.</p></div>
+      <p class="links"><a href="https://resume-analyzer.resumeiq.workers.dev" target="_blank" rel="noopener">Open ResumeIQ</a> <a href="https://github.com/digvijay165/resumeiq" target="_blank" rel="noopener" aria-label="View the ResumeIQ code">View the code</a></p>
+    </li>
+    <li>
+      <img src="img/shelf-home.webp" width="1440" height="900" loading="lazy" alt="">
+      <div><h3>Shelfspace</h3><p>An online library with a 3D book reader. Pages turn like paper, with sound if you want it.</p></div>
+      <p class="links"><a href="https://shelfspace-woad.vercel.app" target="_blank" rel="noopener">Open Shelfspace</a> <a href="https://github.com/digvijay165/Shelfspace" target="_blank" rel="noopener" aria-label="View the Shelfspace code">View the code</a></p>
+    </li>
+  </ul>
+</section>
+
+<section id="services" class="services">
+  <div class="wrap">
+    <h2>What I can build for you</h2>
+    <dl>
+      <div><dt>A business website</dt><dd>Your services, photos, timings, map and a WhatsApp button, on a site that loads quickly on any phone.</dd></div>
+      <div><dt>Orders and bookings</dt><dd>A menu or catalogue customers can order from, and a simple screen where your staff see what came in.</dd></div>
+      <div><dt>Billing and shop tools</dt><dd>GST bills, price lists, stock and customer records, shaped around how your shop already works.</dd></div>
+      <div><dt>Fixes and redesigns</dt><dd>An old site made faster, clearer and easy to use on a phone.</dd></div>
+    </dl>
+
+    <h3>How a project runs</h3>
+    <ol>
+      <li><b>We talk</b> You tell me about the business and what customers ask for most.</li>
+      <li><b>We agree on a price</b> You get the scope, price and date in writing before I start.</li>
+      <li><b>You watch it take shape</b> I send a link you can open on your phone and comment on.</li>
+      <li><b>It goes live</b> The domain and hosting are in your name, and I show you how to update it.</li>
+    </ol>
+  </div>
+</section>
+
+<section id="about" class="about wrap">
+  <h2>You work directly with me</h2>
+  <div>
+    <p>I study AI and Data Science at Rajasthan Technical University in Kota, and I build web apps for everyday work in India: bills, forms, legal help and travel.</p>
+    <p>I handle the design, the code, the database and the launch, so you have one person to call. When I want to understand something properly I build it from scratch, which is how I ended up writing a <a href="https://github.com/digvijay165/The-Java-Series" target="_blank" rel="noopener">Redis-compatible server in plain Java</a>.</p>
+    <p><a href="https://github.com/digvijay165" target="_blank" rel="noopener">GitHub</a> <a href="https://www.linkedin.com/in/digvijay-singh-a188b1382/" target="_blank" rel="noopener">LinkedIn</a></p>
+  </div>
+</section>
+
+<section id="brief" class="brief">
+  <div class="wrap brief-grid">
+    <form id="brief-form">
+      <h2>Tell me what you need</h2>
+      <p>Pick what fits and the message writes itself. You can edit it before you send.</p>
+      <fieldset>
+        <legend>Your business</legend>
+        <div class="chips">
+          <label><input type="radio" name="biz" value="a shop" checked><span>Shop</span></label>
+          <label><input type="radio" name="biz" value="a café or restaurant"><span>Café or restaurant</span></label>
+          <label><input type="radio" name="biz" value="a clinic"><span>Clinic</span></label>
+          <label><input type="radio" name="biz" value="a coaching centre"><span>Coaching centre</span></label>
+          <label><input type="radio" name="biz" value="a workshop"><span>Workshop</span></label>
+          <label><input type="radio" name="biz" value="a business"><span>Something else</span></label>
+        </div>
+      </fieldset>
+      <fieldset>
+        <legend>What it should do</legend>
+        <div class="chips">
+          <label><input type="checkbox" name="need" value="show our services, timings and location" checked><span>Show services and timings</span></label>
+          <label><input type="checkbox" name="need" value="let customers message us on WhatsApp"><span>WhatsApp button</span></label>
+          <label><input type="checkbox" name="need" value="take orders online"><span>Take orders</span></label>
+          <label><input type="checkbox" name="need" value="take bookings"><span>Take bookings</span></label>
+          <label><input type="checkbox" name="need" value="make GST bills"><span>Make GST bills</span></label>
+          <label><input type="checkbox" name="need" value="work in Hindi and English"><span>Hindi and English</span></label>
+        </div>
+      </fieldset>
+      <fieldset>
+        <legend>When you need it</legend>
+        <div class="chips">
+          <label><input type="radio" name="when" value="as soon as possible"><span>As soon as possible</span></label>
+          <label><input type="radio" name="when" value="in the next month or two" checked><span>In a month or two</span></label>
+          <label><input type="radio" name="when" value=""><span>Not sure yet</span></label>
+        </div>
+      </fieldset>
+    </form>
+    <div class="letter">
+      <label for="msg">Your message</label>
+      <textarea id="msg" rows="10" spellcheck="true">Hi Digvijay,
+
+I run a shop and I'd like a website.
+
+Can we talk about it?</textarea>
+      <div class="actions">
+        <a class="btn" id="send" href="mailto:digvijaysingh5360@gmail.com?subject=Website%20project">Open in email</a>
+        <button class="link" type="button" id="copy">Copy message</button>
+      </div>
+      <p class="to">Goes to <a href="mailto:digvijaysingh5360@gmail.com">digvijaysingh5360@gmail.com</a></p>
+      <p id="status" role="status"></p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="wrap">
+  <span>© 2026 Digvijay Singh, Kota, Rajasthan</span>
+  <a href="#main">Back to top</a>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
