@@ -1,6 +1,6 @@
 # Digvijay Singh, freelance web developer
 
-My freelance portfolio: https://digvijay165.github.io/portfolio/
+My freelance portfolio: https://digvijay165.github.io/freelance-portfolio/
 
 Plain HTML, CSS and JavaScript with no build step. To run it locally:
 
