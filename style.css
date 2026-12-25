@@ -79,6 +79,8 @@ nav a:not(.btn):hover { text-decoration: underline; }
   position: relative; aspect-ratio: 16 / 10; overflow: hidden; background: #0d1535;
   border: solid var(--ink); border-width: 0 12px 6px;
 }
+/* Leave room for the edge of the rolled-up shutter */
+.front a { display: block; height: 100%; padding-top: 12px; }
 .front img { width: 100%; height: 100%; object-fit: cover; object-position: top; }
 .shutter {
   position: absolute; inset: 0; display: grid; place-content: center; text-align: center;
